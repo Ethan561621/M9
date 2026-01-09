@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy 9th Monthsary To My Wife</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Pacifico&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Dancing Script', cursive;
+            background: linear-gradient(to bottom, #1a0b2e, #2d1b42);
+            color: white;
+            min-height: 100vh;
+            overflow-x: hidden;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+        
+        .title-container {
+            text-align: center;
+            margin-bottom: 40px;
+            z-index: 10;
+        }
+        
+        h1 {
+            font-size: 3.8rem;
+            color: #4CAF50;
+            text-shadow: 0 0 15px rgba(76, 175, 80, 0.8);
+            margin-bottom: 15px;
+            font-weight: bold;
+            font-family: 'Pacifico', cursive;
+        }
+        
+        .subtitle {
+            font-size: 1.8rem;
+            color: #ffccd5;
+            font-style: italic;
+            margin-top: 10px;
+        }
+        
+        .title-decoration {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 25px;
+            margin-top: 20px;
+        }
+        
+        .title-decoration i {
+            color: #4CAF50;
+            font-size: 2.5rem;
+            animation: pulse 2s infinite;
+        }
+        
+        .message-container {
+            background-color: rgba(76, 175, 80, 0.15); /* Transparent green */
+            backdrop-filter: blur(8px);
+            border-radius: 25px;
+            padding: 40px;
+            max-width: 850px;
+            width: 100%;
+            box-shadow: 0 0 40px rgba(76, 175, 80, 0.4);
+            border: 2px solid rgba(76, 175, 80, 0.5);
+            position: relative;
+            z-index: 5;
+            margin-bottom: 30px;
+            line-height: 1.9;
+        }
+        
+        .message {
+            font-size: 1.6rem;
+            text-align: justify;
+            font-weight: 500;
+        }
+        
+        .message p {
+            margin-bottom: 25px;
+            text-indent: 2em;
+        }
+        
+        .message-highlight {
+            color: #ffccd5;
+            font-weight: bold;
+        }
+        
+        .signature {
+            text-align: right;
+            margin-top: 35px;
+            font-size: 2rem;
+            color: #ffccd5;
+            font-style: italic;
+            font-weight: bold;
+        }
+        
+        .heart {
+            position: absolute;
+            color: #4CAF50;
+            font-size: 2rem;
+            opacity: 0.6;
+            z-index: 1;
+        }
+        
+        /* Animations */
+        @keyframes pulse {
+            0% { transform: scale(1); opacity: 0.7; }
+            50% { transform: scale(1.3); opacity: 1; }
+            100% { transform: scale(1); opacity: 0.7; }
+        }
+        
+        @keyframes float {
+            0% { transform: translateY(100vh) rotate(0deg); opacity: 0; }
+            10% { opacity: 0.8; }
+            90% { opacity: 0.5; }
+            100% { transform: translateY(-100px) rotate(360deg); opacity: 0; }
+        }
+        
+        @keyframes gentleFloat {
+            0% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-20px) rotate(180deg); }
+            100% { transform: translateY(0px) rotate(360deg); }
+        }
+        
+        /* Responsive design */
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2.8rem;
+            }
+            
+            .subtitle {
+                font-size: 1.4rem;
+            }
+            
+            .message {
+                font-size: 1.4rem;
+            }
+            
+            .message-container {
+                padding: 25px;
+            }
+            
+            .signature {
+                font-size: 1.6rem;
+            }
+            
+            .title-decoration i {
+                font-size: 1.8rem;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            h1 {
+                font-size: 2.2rem;
+            }
+            
+            .subtitle {
+                font-size: 1.2rem;
+            }
+            
+            .message {
+                font-size: 1.2rem;
+            }
+            
+            .message-container {
+                padding: 20px;
+            }
+            
+            .signature {
+                font-size: 1.4rem;
+            }
+            
+            .title-decoration i {
+                font-size: 1.5rem;
+            }
+        }
+        
+        /* Romantic frame effect */
+        .message-container::before {
+            content: "";
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            right: 10px;
+            bottom: 10px;
+            border: 1px solid rgba(255, 204, 213, 0.2);
+            border-radius: 15px;
+            pointer-events: none;
+        }
+        
+        .monthsary-number {
+            position: absolute;
+            top: -25px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: rgba(76, 175, 80, 0.8);
+            color: white;
+            font-size: 2rem;
+            font-weight: bold;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 3px solid #ffccd5;
+            box-shadow: 0 0 15px rgba(76, 175, 80, 0.7);
+            font-family: 'Pacifico', cursive;
+        }
+    </style>
+</head>
+<body>
+    <div class="title-container">
+        <h1>Happy 9th Monthsary</h1>
+        <div class="subtitle">to my dearest wife!</div>
+        <div class="title-decoration">
+            <i class="fas fa-heart"></i>
+            <i class="fas fa-heartbeat"></i>
+            <i class="fas fa-heart"></i>
+        </div>
+    </div>
+    
+    <div class="message-container">
+        <div class="monthsary-number">9</div>
+        
+        <div class="message">
+            <p><span class="message-highlight">Hiiiiiiiiiii Princesssss koooooo</span></p>
+            
+            <p>Gusto ko lang sabihin na habang iniisip ko ang mga salitang aking isusulat sa simpleng mensahe na ito, paunti-unting bumabalik sa aking isip ang lahat ng ngiti, tawanan, at pati na din ang mga kalungkutan na ating dinaranas nang magkasama sa nakalipas na siyam na buwan. Parang kahapon lang nung nag-umpisa tayo sa simpleng asaran pero sa pakiramdam ko ay ang dami na nating ginawa magkasama.</p>
+            
+            <p>Sa bawat araw na lumilipas, lalo kong napagtanto kung gaano ako kaswerte kasama ka. Hindi lamang dahil sa mga materyal na bagay, kundi sa mga simpleng sandali tulad ng tawanan natin sa video call, ang pag-aalala mo sa akin kapag ako ay may sakit, at ang pag-unawa mo sa aking mga kahinaan.</p>
+            
+            <p>Maraming salamat sa pagtanggap sa akin ng buong-buo, kasama na ang aking mga kakulitan at ang aking ugali. Salamat sa lahat. Hindi man perpekto ang ating relasyon ngunit ipapangako ko na nariyan ako sa tabi mo sa araw-araw.</p>
+            
+            <p>Happy 9th monthsary princesa ko. Mahal na mahal kita, ngayon, bukas, at magpakailanman.</p>
+        </div>
+        
+        <div class="signature">
+            <p>Forever yours,</p>
+            <p>Your Loving Husband 💖</p>
+        </div>
+    </div>
+    
+    <script>
+        // Create floating hearts
+        function createHearts() {
+            const heartCount = 27; // 9 x 3 = 27 hearts for 9th monthsary
+            const container = document.body;
+            
+            for (let i = 0; i < heartCount; i++) {
+                const heart = document.createElement('div');
+                heart.classList.add('heart');
+                heart.innerHTML = '<i class="fas fa-heart"></i>';
+                
+                // Random position
+                const startPosition = Math.random() * 100;
+                heart.style.left = `${startPosition}vw`;
+                
+                // Random size
+                const size = 0.8 + Math.random() * 2;
+                heart.style.fontSize = `${size}rem`;
+                
+                // Random animation delay and duration
+                const delay = Math.random() * 5;
+                const duration = 12 + Math.random() * 15;
+                
+                heart.style.animation = `float ${duration}s linear ${delay}s infinite`;
+                heart.style.opacity = 0.4 + Math.random() * 0.6;
+                
+                // Random heart color variation (mostly green with some pink)
+                if (Math.random() > 0.8) {
+                    heart.style.color = '#ffccd5'; // Pink hearts occasionally
+                }
+                
+                container.appendChild(heart);
+            }
+            
+            // Add some larger decorative hearts around the title
+            addDecorativeHearts();
+        }
+        
+        function addDecorativeHearts() {
+            const titleContainer = document.querySelector('.title-container');
+            const decorativeHeartCount = 9; // 9 hearts for 9th monthsary
+            
+            for (let i = 0; i < decorativeHeartCount; i++) {
+                const heart = document.createElement('div');
+                heart.classList.add('heart');
+                heart.innerHTML = '<i class="fas fa-heart"></i>';
+                
+                // Position around title
+                const angle = (i / decorativeHeartCount) * Math.PI * 2;
+                const radius = 150;
+                const x = 50 + Math.cos(angle) * radius;
+                const y = 50 + Math.sin(angle) * radius;
+                
+                heart.style.position = 'absolute';
+                heart.style.left = `${x}px`;
+                heart.style.top = `${y}px`;
+                heart.style.fontSize = '3rem';
+                heart.style.color = i % 2 === 0 ? '#4CAF50' : '#ffccd5';
+                heart.style.opacity = '0.7';
+                heart.style.animation = `gentleFloat 4s ease-in-out ${i * 0.5}s infinite`;
+                heart.style.zIndex = '1';
+                
+                titleContainer.style.position = 'relative';
+                titleContainer.appendChild(heart);
+            }
+        }
+        
+        // Add gentle background animation for the message container
+        function addContainerGlow() {
+            const container = document.querySelector('.message-container');
+            let hue = 120; // Start with green
+            
+            setInterval(() => {
+                // Slightly shift the glow color
+                hue = (hue + 0.5) % 360;
+                const color1 = `hsla(${hue}, 70%, 50%, 0.2)`;
+                const color2 = `hsla(${(hue + 30) % 360}, 70%, 50%, 0.1)`;
+                
+                container.style.boxShadow = `0 0 40px ${color1}, inset 0 0 20px ${color2}`;
+            }, 100);
+        }
+        
+        // Initialize effects when page loads
+        window.addEventListener('DOMContentLoaded', () => {
+            createHearts();
+            addContainerGlow();
+            
+            // Add a romantic message in console
+            console.log("%c💚 Happy 9th Monthsary to the most amazing wife! 💚", 
+                "color: #4CAF50; font-size: 18px; font-weight: bold; font-family: 'Pacifico', cursive;");
+            console.log("%cThis page was made with love for my princess 💖", 
+                "color: #ffccd5; font-size: 14px; font-style: italic;");
+            console.log("%c9 months of love and counting... 💕", 
+                "color: #ffccd5; font-size: 12px;");
+        });
+    </script>
+</body>
+</html>
